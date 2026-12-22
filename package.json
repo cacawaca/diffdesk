@@ -1,0 +1,38 @@
+{
+  "name": "diffdesk",
+  "version": "0.1.0",
+  "description": "A local page for reviewing what a coding agent changed: keep, undo or comment on every change, then hand your comments back as one prompt.",
+  "type": "module",
+  "bin": {
+    "diffdesk": "bin/diffdesk.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "codex",
+    "ai-agents",
+    "coding-agent",
+    "code-review",
+    "git",
+    "diff",
+    "diff-viewer",
+    "undo",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/diffdesk.git"
+  }
+}
